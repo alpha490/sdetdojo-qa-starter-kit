@@ -1,0 +1,19 @@
+name: SDET Starter Kit Smoke Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  playwright-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Syntax check k6 smoke script
+        run: node --check k6/smoke.js
+      - name: Verify starter files present
+        run: test -f playwright/LoginPage.ts && test -f playwright/login.spec.ts && test -f selenium/LoginPage.java && test -f rest-assured/UserApiTest.java
