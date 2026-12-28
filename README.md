@@ -25,6 +25,10 @@ Runnable starter templates for **Playwright (TypeScript)**, **Selenium (Java)**,
 | `cucumber/` | Gherkin BDD | Declarative `Scenario Outline` login feature (zero UI locator leaks) | [SDET Guides](https://sdetdojo.in/learn?cat=s-tool-manual-testing) |
 | `docker/` | Docker Compose | Selenium Grid 4 Hub + Chrome node with `shm_size: 2gb` stability fix | [Docker Track](https://sdetdojo.in/learn?cat=s-tool-docker) |
 | `.github/workflows/` | GitHub Actions | Lightweight CI smoke check verifying syntax and starter layout on push | [CI/CD Track](https://sdetdojo.in/learn?cat=s-tool-ci-cd) |
+| `checklists/api-security-owasp-checklist.md` | Markdown Checklist | 10-point API auth, IDOR, JWT, CORS & header QA checks | [JWT Decoder](https://sdetdojo.in/jwt-decoder.html) |
+| `checklists/playwright-flaky-triage-checklist.md` | Markdown Checklist | 16 CI-vs-local Playwright flake root-cause checks | [Bug Hunt](https://sdetdojo.in/bug-hunt.html) |
+| `cheatsheets/sql-joins-qa-cheatsheet.md` | SQL Cheat Sheet | Orphan-row, duplicate, `DENSE_RANK` & `EXCEPT` QA validation queries | [SQL Sandbox](https://sdetdojo.in/sql-sandbox.html) |
+| `templates/bug-report-template.md` | Markdown Template | Clean Jira / GitHub / Linear bug report format | [17 Free Tools](https://sdetdojo.in/tools.html) |
 
 ## Quick Start
 
