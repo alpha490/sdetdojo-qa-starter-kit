@@ -22,6 +22,9 @@ Runnable starter templates for **Playwright (TypeScript)**, **Selenium (Java)**,
 | `selenium/` | Java + Selenium 4 | Explicit-wait Page Object Model (no brittle `@FindBy` / `Thread.sleep`) | [SDET Guides](https://sdetdojo.in/learn?cat=s-tool-selenium) |
 | `rest-assured/` | Java + REST Assured | Thread-safe `RequestSpecification` + payload assertions | [API Challenges](https://sdetdojo.in/api-testing-practice-challenges.html) |
 | `k6/` | JavaScript + k6 | Arrival-rate smoke test with `p95` and error-rate CI gates | [k6 vs JMeter vs Gatling](https://sdetdojo.in/k6-vs-jmeter-vs-gatling.html) |
+| `cucumber/` | Gherkin BDD | Declarative `Scenario Outline` login feature (zero UI locator leaks) | [SDET Guides](https://sdetdojo.in/learn?cat=s-tool-manual-testing) |
+| `docker/` | Docker Compose | Selenium Grid 4 Hub + Chrome node with `shm_size: 2gb` stability fix | [Docker Track](https://sdetdojo.in/learn?cat=s-tool-docker) |
+| `.github/workflows/` | GitHub Actions | Lightweight CI smoke check verifying syntax and starter layout on push | [CI/CD Track](https://sdetdojo.in/learn?cat=s-tool-ci-cd) |
 
 ## Quick Start
 
